@@ -1,0 +1,6 @@
+sku_id,product_name,category,unit_price
+SKU001,Milk 1L,Dairy,60.00
+SKU002,Bread,Bakery,40.00
+SKU003,Eggs 12pc,Dairy,90.00
+SKU004,Rice 5kg,Grocery,350.00
+SKU005,Apples 1kg,Produce,180.00
